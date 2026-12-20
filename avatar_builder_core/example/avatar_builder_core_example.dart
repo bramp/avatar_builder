@@ -1,3 +1,4 @@
+// Example CLI prints generated file paths and JSON output.
 // ignore_for_file: avoid_print
 
 import 'dart:io';
@@ -12,15 +13,12 @@ Future<void> main() async {
 
   // Create a specific avatar.
   final avatar = Avataaar(
-    style: AvatarStyle.circle,
     topType: TopType.shortHairShortFlat,
     accessoriesType: AccessoriesType.prescription01,
     hairColor: HairColor.brown.color,
-    facialHairType: FacialHairType.blank,
     clotheType: ClotheType.hoodie,
     clotheColor: ClotheColor.blue01.color,
     eyeType: EyeType.happy,
-    eyebrowType: EyebrowType.defaultBrow,
     mouthType: MouthType.smile,
     skinColor: SkinColor.light.color,
   );

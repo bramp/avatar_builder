@@ -6,5 +6,10 @@ include: package:very_good_analysis/analysis_options.yaml
 # Only disable a rule when there is a clear, documented justification.
 
 analyzer:
+  errors:
+    # Flutter 3.47+ deprecated package:flutter/material.dart in favor of
+    # package:material_ui/material_ui.dart, but this package supports
+    # Flutter >=3.27.0 where material_ui does not exist.
+    deprecated_member_use: ignore
   exclude:
     - avatar_builder_core/lib/src/svg/svg_data.dart
