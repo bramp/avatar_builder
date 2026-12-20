@@ -4,7 +4,7 @@ description: >-
   customizable attributes using SVG.
 version: 0.3.1
 repository: https://github.com/bramp/avatar_builder
-homepage: https://bramp.github.io/avatar_builder/
+homepage: https://bramp.net/avatar_builder/
 topics:
   - avatar
   - svg

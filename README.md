@@ -24,7 +24,7 @@ A Flutter widget that renders customizable [avataaars](https://getavataaars.com/
   </tr>
 </table>
 
-**[Live Demo](https://bramp.github.io/avatar_builder/)** · **[API Reference](https://pub.dev/documentation/avatar_builder/latest/)**
+**[Live Demo](https://bramp.net/avatar_builder/)** · **[API Reference](https://pub.dev/documentation/avatar_builder/latest/)**
 
 ## Features
 
@@ -144,7 +144,7 @@ final svgString = await avatar.toSvg(loadAsset: SvgCache.instance.load);
 
 ## Example app
 
-A full interactive example is available in the [`example/`](example/) directory and deployed as a **[live demo](https://bramp.github.io/avatar_builder/)**.
+A full interactive example is available in the [`example/`](example/) directory and deployed as a **[live demo](https://bramp.net/avatar_builder/)**.
 
 To run it locally:
 
