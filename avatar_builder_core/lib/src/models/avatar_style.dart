@@ -4,8 +4,7 @@ enum AvatarStyle {
   circle('Circle'),
 
   /// Transparent background.
-  transparent('Transparent')
-  ;
+  transparent('Transparent');
 
   const AvatarStyle(this.label);
 
@@ -121,8 +120,7 @@ enum TopType {
   shortHairTheCaesar('Short Hair The Caesar'),
 
   /// Short hair the caesar side part.
-  shortHairTheCaesarSidePart('Short Hair The Caesar Side Part')
-  ;
+  shortHairTheCaesarSidePart('Short Hair The Caesar Side Part');
 
   const TopType(this.label);
 
@@ -162,8 +160,7 @@ enum AccessoriesType {
   sunglasses('Sunglasses'),
 
   /// Wayfarers.
-  wayfarers('Wayfarers')
-  ;
+  wayfarers('Wayfarers');
 
   const AccessoriesType(this.label);
 
@@ -204,8 +201,7 @@ enum HairColor {
   red('Red', 0xFFC93305),
 
   /// Silver gray.
-  silverGray('Silver Gray', 0xFFE8E1E1)
-  ;
+  silverGray('Silver Gray', 0xFFE8E1E1);
 
   const HairColor(this.label, this.color);
 
@@ -261,8 +257,7 @@ enum HatColor {
   red('Red', 0xFFFF5C5C),
 
   /// White.
-  white('White', 0xFFFFFFFF)
-  ;
+  white('White', 0xFFFFFFFF);
 
   const HatColor(this.label, this.color);
 
@@ -291,8 +286,7 @@ enum FacialHairType {
   moustacheFancy('Moustache Fancy'),
 
   /// Magnum moustache.
-  moustacheMagnum('Moustache Magnum')
-  ;
+  moustacheMagnum('Moustache Magnum');
 
   const FacialHairType(this.label);
 
@@ -328,8 +322,7 @@ enum FacialHairColor {
   platinum('Platinum', 0xFFECDCBF),
 
   /// Red.
-  red('Red', 0xFFC93305)
-  ;
+  red('Red', 0xFFC93305);
 
   const FacialHairColor(this.label, this.color);
 
@@ -367,8 +360,7 @@ enum ClotheType {
   shirtScoopNeck('Shirt Scoop Neck'),
 
   /// V-neck shirt.
-  shirtVNeck('Shirt V-Neck')
-  ;
+  shirtVNeck('Shirt V-Neck');
 
   const ClotheType(this.label);
 
@@ -428,8 +420,7 @@ enum ClotheColor {
   red('Red', 0xFFFF5C5C),
 
   /// White.
-  white('White', 0xFFFFFFFF)
-  ;
+  white('White', 0xFFFFFFFF);
 
   const ClotheColor(this.label, this.color);
 
@@ -473,8 +464,7 @@ enum GraphicType {
   resist('Resist'),
 
   /// Bear.
-  bear('Bear')
-  ;
+  bear('Bear');
 
   const GraphicType(this.label);
 
@@ -518,8 +508,7 @@ enum EyeType {
   wink('Wink'),
 
   /// Wacky wink.
-  winkWacky('Wink Wacky')
-  ;
+  winkWacky('Wink Wacky');
 
   const EyeType(this.label);
 
@@ -566,8 +555,7 @@ enum EyebrowType {
   upDown('Up Down'),
 
   /// Up down natural eyebrows.
-  upDownNatural('Up Down Natural')
-  ;
+  upDownNatural('Up Down Natural');
 
   const EyebrowType(this.label);
 
@@ -611,8 +599,7 @@ enum MouthType {
   twinkle('Twinkle'),
 
   /// Vomit.
-  vomit('Vomit')
-  ;
+  vomit('Vomit');
 
   const MouthType(this.label);
 
@@ -641,8 +628,7 @@ enum SkinColor {
   darkBrown('Dark Brown', 0xFFAE5D29),
 
   /// Black.
-  black('Black', 0xFF614335)
-  ;
+  black('Black', 0xFF614335);
 
   const SkinColor(this.label, this.color);
 

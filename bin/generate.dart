@@ -33,8 +33,8 @@ void _printUsage() {
 }
 
 Future<void> main(List<String> arguments) async {
-  String output = 'avatar.svg';
-  int count = 1;
+  var output = 'avatar.svg';
+  var count = 1;
   int? seed;
   AvatarStyle? styleOverride;
 
@@ -62,8 +62,9 @@ Future<void> main(List<String> arguments) async {
   }
 
   if (!Directory(_assetsDir).existsSync()) {
-    stderr.writeln('Error: $_assetsDir not found.');
-    stderr.writeln('Run this tool from the workspace root directory.');
+    stderr
+      ..writeln('Error: $_assetsDir not found.')
+      ..writeln('Run this tool from the workspace root directory.');
     exitCode = 1;
     return;
   }
