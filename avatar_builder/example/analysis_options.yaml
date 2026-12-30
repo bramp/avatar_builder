@@ -8,6 +8,9 @@ analyzer:
     # Temporary workaround until Flutter >=3.47 / package:material_ui migration
     # (see https://github.com/bramp/avatar_builder/issues/9).
     deprecated_member_use: ignore
+  exclude:
+    - build/**
+    - web/**
 
 linter:
   rules:
